@@ -1,0 +1,10 @@
+{
+  "name": "product-source",
+  "config": {
+    "connector.class": "io.confluent.kafka.connect.datagen.DatagenConnector",
+    "kafka.topic": "products",
+    "schema.filename": "/schemas/product.avsc",
+    "max.interval": 100,
+    "tasks.max": "1"
+  }
+}

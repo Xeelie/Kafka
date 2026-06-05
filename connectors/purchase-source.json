@@ -1,0 +1,10 @@
+{
+  "name": "purchase-source",
+  "config": {
+    "connector.class": "io.confluent.kafka.connect.datagen.DatagenConnector",
+    "kafka.topic": "purchases",
+    "schema.filename": "/schemas/purchase.avsc",
+    "max.interval": 20,
+    "tasks.max": "1"
+  }
+}
